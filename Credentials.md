@@ -1,0 +1,1 @@
+Посетите веб-сайт [qTranslate-X](https://qtranslatexteam.wordpress.com/credentials/) для получения учетных данных.
