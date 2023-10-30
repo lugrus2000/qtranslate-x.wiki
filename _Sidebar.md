@@ -1,7 +1,7 @@
 #### [qTranslate-X](https://github.com/lugrus2000/qtranslate-x/wiki) ####
 * [Описание](https://github.com/lugrus2000/qtranslate-x/wiki/Description)
 * [Установка](https://github.com/lugrus2000/qtranslate-x/wiki/Installation)
-* [Часто задаваемые вопросы](https://github.com/lugrus2000/qtranslate-x/wiki/Frequently-Asked-Questions)
+* [Часто задаваемые вопросы  (FAQ)](https://github.com/lugrus2000/qtranslate-x/wiki/Frequently-Asked-Questions)
 * [Посетить сайт](https://github.com/lugrus2000/qtranslate-x/wiki/Credentials)
 * [Пользовательская интеграция плагинов](https://github.com/lugrus2000/qtranslate-x/wiki/Custom-page-(plugin)-integration)
 
