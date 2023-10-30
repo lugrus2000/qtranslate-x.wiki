@@ -1,0 +1,1 @@
+Общее описание можно найти на сайте [WordPress website](https://wordpress.org/plugins/qtranslate-x/ "qTranslate-X description") и на сайте [qTranslate-X explained](https://qtranslatexteam.wordpress.com/about/).
