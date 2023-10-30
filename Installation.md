@@ -14,4 +14,4 @@
      вилок `qTranslate` может потребовать перенастройки названий языков и таксономий, если только вы не переименуете соответствующие записи базы данных 
      напрямую.
 
-Вам также может оказаться полезным этот [документ по миграции] (https://qtranslatexteam.wordpress.com/2015/02/24/migration-from-other-multilingual-plugins/ «Пошаговая миграция»).
+Вам также может оказаться полезным этот [документ по миграции](https://qtranslatexteam.wordpress.com/2015/02/24/migration-from-other-multilingual-plugins/ "Step-by-Step Migration").
